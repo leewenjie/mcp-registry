@@ -1,0 +1,21 @@
+name: oxaide
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - finance
+    - regulatory-filings
+    - kyb
+    - apac
+    - sec-edgar
+    - singapore
+    - remote
+about:
+  title: Oxaide APAC and US Regulatory Filings
+  description: Zero-PII APAC exchange filings, US SEC 8-K/10-K datasets, APAC enforcement screening, and 9-source Singapore ACRA KYB.
+  icon: https://oxaide.com/apple-touch-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://oxaide.com/mcp
